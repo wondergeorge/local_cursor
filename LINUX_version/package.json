@@ -55,8 +55,14 @@
       "synopsis": "A local coding agent",
       "maintainer": "Wonder George <noreply@localhost>",
       "target": [
-        "AppImage",
-        "deb"
+        {
+          "target": "AppImage",
+          "artifactName": "George-Coder-${version}-linux-${arch}.${ext}"
+        },
+        {
+          "target": "deb",
+          "artifactName": "George-Coder-${version}-linux-${arch}.${ext}"
+        }
       ]
     }
   },
